@@ -92,7 +92,7 @@ node src/server.js
 
 ## 📋 Roadmap de Aprendizaje
 
-- [ ] **Etapa 1 — Servidor nativo (`http`):** Levantar un servidor básico con un único endpoint que devuelva un objeto JSON (probado por ejemplo en Postman).
+- [x] **Etapa 1 — Servidor nativo (`http`):** Levantar un servidor básico con un único endpoint que devuelva un objeto JSON (probado por ejemplo en Postman).
 - [ ] **Etapa 2 — Migración a Express:** Replicar el comportamiento usando `express()` y ver qué simplifica.
 - [ ] **Etapa 3 — Modularización y middlewares:** Separar rutas/controladores, usar `app.use()` y entender `next()` y middlewares de error.
 - [ ] **Etapa 4 — Caché y seguridad:** Incorporar caché simple, `express-rate-limit` y `helmet`.
