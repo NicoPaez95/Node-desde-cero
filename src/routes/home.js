@@ -2,29 +2,11 @@
 
 const express = require("express");
 const router = express.Router();
+const { homeController, boomController } = require("../controllers/homeController.js");
 
-router.get("/", (req, res, next) => {
+router.get("/", homeController);
 
-    try {
-        res.status(200).json({
-            section: "home",
-            message: "Bienvenido al mini portafolio",
-
-
-        });
-    } catch (err) {
-        next(err);
-    }
-});
-
-router.get("/boom", (req, res, next) => {
-    try {
-        throw new Error("Falló algo dentro de /home/boom");
-    } catch (err) {
-        next(err);
-    }
-});
-
+router.get("/boom", boomController);
 
 module.exports = router;
 
