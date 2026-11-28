@@ -7,6 +7,8 @@ const errorHandler = require("./middlewares/errorHandler.js")
 const helmet = require("helmet");
 const rateLimit = require("express-rate-limit")
 
+const cacheMiddleware = require("./middlewares/cacheMiddleware.js")
+
 const PORT = process.env.PORT || 3000;
 const HOST = "127.0.0.1";
 const server = express();
@@ -29,7 +31,8 @@ server.use((req, res, next) => {
     next();
 });
 
-
+//midleware de cacheo
+server.use(cacheMiddleware);
 //rutas
 server.use("/home", homeRouter);
 
