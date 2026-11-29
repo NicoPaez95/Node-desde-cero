@@ -1,6 +1,5 @@
-//src/middlewares/cacheMiddleware.js
-
-const { getCache, setCache } = require("../utils/cache.js")
+// src/middlewares/cacheMiddleware.js
+const { getCache, setCache } = require("../utils/cacheProvider.js");
 
 const cacheMiddleware = (req, res, next) => {
     //cheque el metodo no sea por  un post ,put,patch 
@@ -24,3 +23,5 @@ const cacheMiddleware = (req, res, next) => {
     //sino pasa con next
     next();
 }
+
+module.exports = cacheMiddleware;
